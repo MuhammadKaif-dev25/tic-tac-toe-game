@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  text-align: center;
+  background: #323031;
+  background: linear-gradient(
+    171deg,
+    rgba(50, 48, 49, 1) 48%,
+    rgba(193, 189, 179, 1) 100%
+  );
+}
+.heading {
+  color: #c1bdb3;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  font-size: 3.5rem;
+}
+.container {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: repeat(3, 1fr);    
+    gap: 1rem;
+  }
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 0 22px rgb(0, 0, 0, 0.4);
+  background-color: #4d4b4c;
+  font-size: 15vmin;
+  padding-bottom: 5rem;
+  color: #c1bdb3;
+}
+#reset {
+  padding: 15px;
+  border-radius: 1rem;
+  font-size: 1.1rem;
+  border: none;
+  background-color: #3d3b3c;
+  color: #c1bdb3;
+  cursor: pointer;
+  margin-bottom: 8px;
+  box-shadow: 0 0 22px rgb(0, 0, 0, 0.4);
+  font-weight: bold;
+}
+.newGame {
+  padding: 15px;
+  border-radius: 1rem;
+  font-size: 1.1rem;
+  border: none;
+  background-color: #3d3b3c;
+  color: #c1bdb3;
+  cursor: pointer;
+  box-shadow: 0 0 22px rgb(0, 0, 0, 0.4);
+  font-weight: bold;
+}
+
+.msg {
+  height: 75vmin;
+  color: #7f7979;
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hide {
+  display: none;
+}
+.player-x{
+    color : #AA9662 !important;
+}
